@@ -1,0 +1,12 @@
+cat > .gitignore <<'EOF'
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+.DS_Store
+ask-my-pdf-bot/
+EOF
